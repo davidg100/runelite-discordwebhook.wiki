@@ -1,0 +1,17 @@
+Credit to [Forsco](https://github.com/forsco) for pointing me to Webhooks as a non-hosted bot solution: [Runelite PR](https://github.com/runelite/runelite/pull/6159) . Focuses on drops and pets only, compared to Forsco's PR.
+
+Used [k3kdude's Webhook class](https://gist.github.com/k3kdude/fba6f6b37594eae3d6f9475330733bdb) as a base.
+
+A user can input a Discord Webhook URL into the textbox. The plugin will watch for valuable drops and pet events to report to this URL in JSON format. The Webhook will report the drops as an embedded message. 
+
+![ssword](https://i.imgur.com/HIgaV1P.png)
+![ssworddwh](https://i.imgur.com/7tqeZ43.png)
+
+Drops that are reported are:
+* Greater than 1,000,000 GP or greater, based on the Grand Exchange value
+* Items on the Boss Collection Log that are untradeable 
+* Items on the Boss Collection Log that have a drop rate of 1/1000 or more 
+
+***
+
+**Concerns:** Spam is a possible issue. Webhooks do not allow for moderation themselves, so servers would need to employ anti-spam to monitor it.
