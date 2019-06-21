@@ -13,7 +13,7 @@ Drops that are reported are:
 * Items on the Boss Collection Log that have a drop rate of 1/1000 or more 
 
 ***
-Files: 
+Files: https://github.com/davidg100/runelite-discordwebhook/tree/master/runelite-client/src/main/java/net/runelite/client/plugins/discordwebhook
 
 ***
 **Concerns:** 
