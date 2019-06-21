@@ -1,4 +1,4 @@
-Credit to [Forsco](https://github.com/forsco) for pointing me to Webhooks as a non-hosted bot solution: [Runelite PR](https://github.com/runelite/runelite/pull/6159) . Focuses on drops and pets only, compared to Forsco's PR.
+Credit to [Forsco](https://github.com/forsco) for pointing me to Webhooks as a non-hosted bot solution: [Runelite PR](https://github.com/runelite/runelite/pull/6159). Focuses on drops and pets only, unlike to Forsco's PR which aimed to have more events.
 
 Used [k3kdude's Webhook class](https://gist.github.com/k3kdude/fba6f6b37594eae3d6f9475330733bdb) as a base.
 
