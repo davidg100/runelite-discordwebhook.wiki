@@ -2,7 +2,7 @@ Credit to [Forsco](https://github.com/forsco) for pointing me to Webhooks as a n
 
 Used [k3kdude's Webhook class](https://gist.github.com/k3kdude/fba6f6b37594eae3d6f9475330733bdb) as a base.
 
-A user can input a Discord Webhook URL into the textbox. The plugin will watch for valuable drops and pet events to report to this URL in JSON format. The Webhook will report the drops as an embedded message. 
+A user can input a Discord Webhook URL into the textbox. The plugin will watch for valuable drops and pet events and sends JSON to this URL. The Webhook will report the drops as an embedded message. 
 
 ![askirt](https://i.imgur.com/0vXNPc4.png)
 ![askirtdwh](https://i.imgur.com/lRimCzk.png)
