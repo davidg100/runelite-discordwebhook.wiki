@@ -14,7 +14,7 @@ Drops that are reported are:
 
 ***
 Files: https://github.com/davidg100/runelite-discordwebhook/tree/master/runelite-client/src/main/java/net/runelite/client/plugins/discordwebhook
-
+- Currently using MinLootValue toggle for testing 
 ***
 **Concerns:** 
 * Spam is a possible issue. Webhooks do not allow for moderation themselves, so servers would need to employ anti-spam to monitor it.
