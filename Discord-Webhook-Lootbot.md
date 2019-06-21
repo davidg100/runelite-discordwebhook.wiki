@@ -13,5 +13,12 @@ Drops that are reported are:
 * Items on the Boss Collection Log that have a drop rate of 1/1000 or more 
 
 ***
+Files: 
 
-**Concerns:** Spam is a possible issue. Webhooks do not allow for moderation themselves, so servers would need to employ anti-spam to monitor it.
+***
+**Concerns:** 
+* Spam is a possible issue. Webhooks do not allow for moderation themselves, so servers would need to employ anti-spam to monitor it.
+
+**Bugs/Fixes:**
+* Clue rewards are not reported correctly.
+* Pet reports not tested.
