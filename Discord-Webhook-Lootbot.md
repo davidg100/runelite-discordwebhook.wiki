@@ -9,7 +9,7 @@ A user can input a Discord Webhook URL into the textbox. The plugin will watch f
 
 Drops that are reported are:
 * Greater than 1,000,000 GP or greater, based on the Grand Exchange value
-* Items on the Boss Collection Log that are untradeable 
+* Items on the Boss Collection Log that are untradeable (and aren't head drops)
 * Items on the Boss Collection Log that have a drop rate of 1/1000 or more 
 
 ***
@@ -20,5 +20,6 @@ Files: https://github.com/davidg100/runelite-discordwebhook/tree/master/runelite
 * Spam is a possible issue. Webhooks do not allow for moderation themselves, so servers would need to employ anti-spam to monitor it.
 
 **Bugs/Fixes:**
-* Clue rewards are not reported correctly.
-* Pet reports not tested.
+* Clue rewards are not reported correctly
+* Phoenix should work but it needs further testing
+* A method to check for Ba gambles needs to be added
